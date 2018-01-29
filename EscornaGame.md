@@ -1,0 +1,1 @@
+Este mini proyecto consiste en crear una serie de circuitos que aumentan la dificultad de su realización progresivamente. 
